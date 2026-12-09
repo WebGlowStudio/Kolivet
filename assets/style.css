@@ -314,3 +314,9 @@ textarea.inp{min-height:96px;resize:vertical}
  .cards.c4 .card p{font-size:14.5px}
  .hero-fig .arch{aspect-ratio:1/1}
 }
+
+/* Ana 2026-12-09: compact cookie bar in normal flow under header (never covers content or photo) */
+.cookie{position:static;left:auto;right:auto;bottom:auto;max-width:none;width:100%;border:0;border-bottom:1px solid rgba(226,198,211,.25);border-radius:0;padding:6px max(20px,calc((100% - 1180px)/2 + 28px));box-shadow:none;font-size:12.5px;line-height:1.4;display:flex;flex-direction:row;gap:14px;align-items:center;justify-content:center}
+.cookie p{margin:0}
+.cookie button{flex:none;min-height:28px;padding:0 12px;border-radius:0;font-size:12.5px;width:auto}
+@media (max-width:620px){.cookie{position:static;left:auto;right:auto;bottom:auto;max-width:none;flex-direction:row;align-items:center;gap:10px;padding:6px 14px;font-size:12px}.cookie button{width:auto;min-height:26px;padding:0 10px;font-size:12px}}
